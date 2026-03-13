@@ -1,4 +1,4 @@
-# se placer dans le bon dossier
+# Se placer dans le bon dossier
 Ouvrez votre gestionnaire de fichiers et allez dans le dossier yverdon-inventory. 
 
 Sur Windows : 
@@ -25,7 +25,7 @@ Tu devrais voir une barre en bas du finder :
 - Fait click droit sur le dernier dossier
 - Puis ouvrir dans le terminal
 
-# git
+# Git
 On travaille sur la branche develop.
 - `main` : code prêt pour la production
 - `develop` : branche de développement principale
@@ -135,7 +135,7 @@ docker compose down
 docker compose down -v
 ```
 
-# paramétrer VS-Code
+# Paramétrer VS-Code
 
 Ajouter la base de données comme suer l'image : 
 ![paramètre image](./images/base-de-donnee-param.png "paramètre image")
