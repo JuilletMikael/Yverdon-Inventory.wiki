@@ -1,7 +1,7 @@
 # se placer dans le bon dossier
-Ouvrez votre gestionaire de fichier et allez dans le dossier yverdon-inventory. 
+Ouvrez votre gestionnaire de fichiers et allez dans le dossier yverdon-inventory. 
 
-Sur windows : 
+Sur Windows : 
 - faire un click droit -> ouvrir dans le terminal
 - Ouvrir WSL 
 ```shell
@@ -9,7 +9,7 @@ wsl
 ```
 Tu est dans wsl pour la majorité des commandes et principalement GIT. 
 
-Si tu doit run docker tu peu faire un exit puis revenir sur wsl.
+Si tu dois run docker, tu peux faire un exit, puis revenir sur wsl.
 
 - Quitter WSL
 ```shell
@@ -26,30 +26,30 @@ Tu devrais voir une barre en bas du finder :
 - Puis ouvrir dans le terminal
 
 # git
-On travail sur la branche develop.
+On travaille sur la branche develop.
 - `main` : code prêt pour la production
 - `develop` : branche de développement principale
 - `feature/*` : nouvelles fonctionnalités
 
-## Mode Classique 
+## Mode classique 
 
 1. se déplacer sur develop
 ```shell
 git checkout develop
 ```
 
-2. pull pour être sur que tu as la dernière verssion
+2. pull pour être sûr que tu as la dernière version
 ```shell
 git pull
 ```
 
 ### Créer une branche
-Quand tu dois ajouter une fonctionalité.
+Quand tu dois ajouter une fonctionnalité.
 ```shell
 git checkout -b feature/nom-de-la-feature
 ```
 
-Ensuite tu peu modifier le code que tu veux. 
+Ensuite tu peux modifier le code que tu veux. 
 
 ### Ajouter des modifications 
 
@@ -68,7 +68,7 @@ Tout ajouter
 git add .
 ```
 
-Creer un message définisant vos modifications avec un type de modification (voir exemeple).
+Créer un message définissant vos modifications avec un type de modification (voir exemple).
 
 ```shell
 git commit -m "type: mon messsage"
@@ -90,7 +90,7 @@ Types :
 - `test` : ajout ou modification de tests
 - `chore` : tâches de maintenance
 
-Une fois tout ajouter, push les ficher. 
+Une fois, tout ajouter, push les ficher. 
 ```shell
 git push
 ```
@@ -105,7 +105,7 @@ To push the current branch and set the remote as upstream, use
 To have this happen automatically for branches without a tracking
 upstream, see 'push.autoSetupRemote' in 'git help config'.
 ```
-C'est normal c'est que la branche n'existe pas à distance, il suffit de faire. 
+C'est normal, c'est que la branche n'existe pas à distance, il suffit de faire. 
 
 ```shell
 git push --set-upstream origin feature/doc
@@ -113,7 +113,7 @@ git push --set-upstream origin feature/doc
 
 
 # Lancer le projet
-Une fois que vous êtes sur la bonne branche vous pouvez démarer le serveur.
+Une fois que vous êtes sur la bonne branche, vous pouvez démarrer le serveur.
 
 ## docker
 1. Lancer votre application docker desktop.
@@ -124,18 +124,18 @@ Lancez le docker :
 docker compose up -d
 ```
 
-Eteindre 
+Éteindre 
 ```shell
 docker compose down
 ```
 
 
-Eteindre et SUPPRIMER les fichiers
+Éteindre et SUPPRIMER les fichiers
 ```shell
 docker compose down -v
 ```
 
 # paramétrer VS-Code
 
-Ajouter la base de donnée comme suer l'image : 
-![paramettre image](./images/base-de-donnee-param.png "parametre image")
+Ajouter la base de données comme suer l'image : 
+![paramètre image](./images/base-de-donnee-param.png "paramètre image")
