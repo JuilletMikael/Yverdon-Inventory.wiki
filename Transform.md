@@ -55,23 +55,3 @@ ex. objet cassé pour Vitrine cassée ou défectueux pour Éclaire mal
 Il n'existe pas de données existantes pour ces valleures, losr ce que nous inséreront ces valleurs nous définieront la valleur de non définie.
 
 Valleurs : non définie, payé, non-payée (valleur par défault)
-
-
-
-
-
-
-# staging.FournisseurContact
-
-| Staging column | Destination table and column | description |
-|-------- |--------| --------|
-| entreprise     | Center   | Right    |
-
-class FournisseurContact {
-    entreprise : TEXT
-    contact : TEXT
-    telephone : TEXT
-    email : TEXT
-    type_materiel : TEXT
-    remarques : TEXT
-  }
