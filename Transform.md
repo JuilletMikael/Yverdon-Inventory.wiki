@@ -5,8 +5,6 @@ Nous commencerons par les tables intermédiaires, puis nous passerons à la base
 
 # Faciles ROUGE
 
-Est-ce que l'on modifie toutes les valleurs dans staging ou ça reste clean ?
-
 ## Staging Signalement
 
 | Staging column | Destination table and column | description |
